@@ -1,0 +1,9 @@
+services:
+  frontend:
+    build: ./frontend
+    container_name: express-frontend
+    ports:
+      - "3000:3000"
+    environment:
+      BACKEND_URL: http://3.26.17.244:5000
+    restart: unless-stopped
